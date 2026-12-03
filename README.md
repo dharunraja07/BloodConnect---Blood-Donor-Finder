@@ -20,11 +20,7 @@ npm install
 
 Create `backend/.env` using `.env.example` as a guide:
 
-```env
-PORT=3000
-MONGO_URI=mongodb://127.0.0.1:27017/bloodconnect
-JWT_SECRET=bloodconnect-secret-change-this
-```
+
 
 Start MongoDB locally, or use a MongoDB Atlas connection string in `MONGO_URI`.
 
