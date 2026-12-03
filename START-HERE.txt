@@ -1,0 +1,4 @@
+1) Backend terminal: cd backend, npm install, copy .env.example to .env, ensure MongoDB is running, npm run dev.
+2) Frontend terminal: cd frontend, npm install, npm run dev.
+3) Open the Vite URL. Register an account, then log in.
+MongoDB creates the database and collections automatically on first insert.
